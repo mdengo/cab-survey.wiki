@@ -12,11 +12,7 @@ We assume our data set is relatively clean and minable with the given technologi
 As there are no kernels published yet on kaggle.com for this particular data set, there might be the case that it is not relevant enough or not of enough interest. However, this circumstance is very unlikely - and even if our insights will not be significant, they are still insights which will be sufficient for passing the course. The team members’ schedule might prevent the team from meeting the deadline, but good time management should handle this. 
 
 ### Terminlogy
-Terminology: Create a list of business terms and data-mining terms that
-are relevant to your project and write them down in a glossary with defi-
-nitions (and perhaps examples), so that everyone involved in the project
-can have a common understanding of those terms.
-We will fulfill this over time. 
+Our glossar can be found [here](https://github.com/mdengo/cab-survey/wiki/Glossar-(Terminology))
 
 ### Costs and Benefits
 This project will cost no money, but it will cost the team’s time and energy. Still, our benefits will be knowledge gain and some interesting insights into the Indian social community which might even help development organizations or the Indian administration. Finally, completing any kind of project will strengthen our competencies and satisfy our eagerness to create. 
