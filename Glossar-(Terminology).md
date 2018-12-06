@@ -1,7 +1,10 @@
 # Glossar 
 This glossar aims at fulfilling the CRISP-DM Business Understanding part. Whenever we encounter a new terminology that is relevant to our data mining goal, we will report our findings here. 
+## Indian Culture
+### On Gauna ceremony 
+The Gauna ceremony is a ceremony that is mainly held in the northern states of India. It probably emerged out of the common child marriages, when the children did neither enter puberty nor were ready to lead their own household. For that reason, after the wedding the wife remained at their parents until the Gauna ceremony was performed, which meant the husbands familiy takes over responsibility and care of the wife. More details can be found [here](http://myjourney-shagufta.blogspot.com/2007/05/gauna-what-is-it.html)
 
-## On height of Indian people
+### On height of Indian people
 According to [wikipedia](https://en.wikipedia.org/wiki/List_of_average_human_height_worldwide), the average size of an Indian male is 166.3cm and 152.6cm for women. There are different opinions on how body size affects your health. This [TIMES article](http://time.com/4932362/is-being-tall-bad-for-your-health/) states that in general a large body may increase and decrease some risks, but in total the relevance of body size is very low. In [Shorter height is related to lower cardiovascular disease risk – A narrative review by Thomas T. Samaras](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3861069/) these facts are clarified. [Here](https://www.nber.org/papers/w21036) the shortness of Indian children is explained by Indian families favoring their first born son in comparison to younger siblings and especially females. In this [Indian Times Article](https://timesofindia.indiatimes.com/india/Indians-growing-taller-but-fall-short-in-world-order/articleshow/53691857.cms) a new trend of taller children in India is observed (and taller adults). It also confirms that environmental and life condition play a much larger role in growth in comparison to genes. To conclude, from a low height we can probably derive bad living conditions. 
 
 ## Some medical terms concerning our features
