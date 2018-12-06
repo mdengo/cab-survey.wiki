@@ -21,7 +21,8 @@ insomnia, fatique, leg cramps, high pulse rate, paleness, dizziness
 
 ### Heart disease[[2]](https://www.mayoclinic.org/diseases-conditions/heart-disease/symptoms-causes/syc-20353118)
 **typical causes** <br>
-Heart infection can be caused by bacteria, viruses and parasites- thus hygiene plays a large role. Diabetes, obesity, poor diet, drug and medication abuse, stress and high blood pressure increase the risk for heart diseases in general. Men are more affected than women in general, as well as older people. 
+Heart infection can be caused by bacteria, viruses and parasites- thus hygiene plays a large role. Diabetes, obesity, poor diet, drug and medication abuse, stress and high blood pressure increase the risk for heart diseases in general. Men are more affected than women in general, as well as older people. <br>
+
 **and symptoms:** <br>
 shortness of breath, low robustness against exertion, unusual/irregular heart beat, heart attack symptoms
 ### Diabetes
