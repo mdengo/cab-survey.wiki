@@ -27,7 +27,9 @@ insomnia, fatique, leg cramps, high pulse rate, paleness, dizziness
 Heart infection can be caused by bacteria, viruses and parasites- thus hygiene plays a large role. Diabetes, obesity, poor diet, drug and medication abuse, stress and high blood pressure increase the risk for heart diseases in general. Men are more affected than women in general, as well as older people. <br>
 
 **and symptoms:** <br>
-shortness of breath, low robustness against exertion, unusual/irregular heart beat, heart attack symptoms
+shortness of breath, low robustness against exertion, unusual/irregular heart beat, heart attack symptoms,
+this [article](https://www.webmd.com/heart-disease/features/5-heart-rate-myths-debunked#2)states a heart rate above 76 indicates an increased risk of heart diseases.
+
 ### Diabetes
 [This site](https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes) offers a good overview. To shorten it up, both type 1 and type 2 diabetes may be caused by genes and living conditions, while for type 1 there is a suspection that a virus infection might be the case. For type 1, typical symptoms are unexplainable weight loss, increased hunger, fatigue, slow healing of sores, increased thirst and urination. 
 
